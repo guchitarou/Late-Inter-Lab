@@ -1,5 +1,5 @@
 # 環境構築
-[READMEに戻る](./README)
+[READMEに戻る](./README.md)
 
 ## 実行環境
 * WSL
@@ -11,11 +11,11 @@
 
 
 ## モデルの重みダウンロード
-下記のHuggingFaceページからモデルを取得した。
+下記のHuggingFaceページからモデル重みをダウンロードしてください。
 
-[HuggingFaceURL](https://huggingface.co/bclavie/JaColBERT/tree/main)
+[Hugging Face モデルページ](https://huggingface.co/bclavie/JaColBERT/tree/main)
 
-ダウンロード後下記のフォルダはいかに格納する。
+ダウンロード後下記のフォルダ配下に格納する。
 ```
 Late-Inter-Lab
 └──model_weights
@@ -28,7 +28,7 @@ Late-Inter-Lab
    ├── tokenizer_config.json
    └── vocab.txt
 ```
-## 仮想環境使った寛容構築
+## 仮想環境使った環境構築
 dockerコンテナを使って環境構築を実施した。下記に例を示します。
 ```
 docker run -it --gpus all --name jaColBert_env -v /mnt/e/Late-Inter-Lab:/workspace pytorch/pytorch:2.2.0-cuda12.1-cudnn8-runtime bash
@@ -36,14 +36,17 @@ docker run -it --gpus all --name jaColBert_env -v /mnt/e/Late-Inter-Lab:/workspa
 
 ## ライブラリダウンロード
 ### ■ aptでインストール
-下記のコマンドでライブラリをダウンロードする。
+下記のコマンドでライブラリをインストールする。
 ```
 apt-get update && apt-get install -y gcc
 ```
 ### ■ pipでインストール
+下記のPIPコマンドでライブラリをインストールする。
 ```
 pip install --upgrade pip
 pip install -r requirements.txt
 ```
 
-[READMEに戻る](./README)
+インストールが完了すれば、環境構築は完了です。
+
+[READMEに戻る](./README.md)
