@@ -4,7 +4,7 @@ from pylate import indexes, models, retrieve
 # ---<引数>---
 input_json_path = "./anthropic_id_to_text.json"
 # 検索ワード　or 文
-queries = ["質問例：日本人で最近アンソロピックに入った人いる？"]
+queries = ["最近アンソロピックで注目されているAIモデルの名前は何ですか"]
 # ------------
 
 # 対応表を読み込む
